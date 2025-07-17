@@ -1,0 +1,26 @@
+*PATIENT RELETED BUGS*
+1. patient should not able to see unapproved doctors on his dashboard.
+2. patient should able to see the available slots of doctor by clicking on book button.
+3. patient should able to see contact(phone) of doctor on his dashboard after booking appointment.
+4. appointment should automatically cancelled (removed from dashboard )when day changes.
+5. i see that patient can book an appointment even though doctor don't have that particular slot available.
+6. slot availability for doctor should be removed when one patient books that slot. patient can see only remaining available slot.
+7. patient should get option to review/rating after doctor appointment completed.
+8. patient should able to see only specialisation like gyno,physio,cardio ect. by clicking on it he will able to see all doctor with 
+   that specialisation. for ex. zomato(by clicking biryani consumer will get all restaurants in his location that provide biryani).
+9. patient should able to add his location using google map api. like zomato.
+
+*DOCTOR RELATED BUGS*
+1. doctor's availability should be deleted from database when patient book an appointment for that slot.
+2. doctor should able to see patient address on his booked appointment section on his dashboard.
+3. appointment should be automatically deleted from database if its status is pending on next day
+4. doctor should have choice to cancel appointment. if he unable to visit the location.
+5. i saw one bug like, doctor is unable to see location(address object) of patient. add this feature to doctor's dashboard.
+6. doctor should have option to mark appointment complete. when he complete his visit.
+7. doctor should able to see patient location on google map like zomato delivery partner, so he can reach patient.
+
+
+*ADMIN RELETED BUGS*
+1. admin should not able to delete other admin.
+2. admin dashboard should not contain list of all users to delete, insted admin should have option to search user by email_id and then delete them.
+3. 
