@@ -16,7 +16,7 @@ function Navbar() {
   return (
     <nav style={styles.nav}>
       <div style={styles.left}>
-        <strong>🏥 Physio-Connect</strong>
+        <strong>🏥 MediSphere</strong>
       </div>
 
       <div style={styles.center}>

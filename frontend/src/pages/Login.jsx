@@ -34,7 +34,7 @@ function Login() {
   return (
     <div className="min-h-screen flex flex-col justify-center items-center bg-gradient-to-br from-sky-300 via-white to-sky-300 px-4">
       <div className="w-full max-w-md bg-white shadow-xl rounded-xl p-8">
-        <h2 className="text-3xl font-bold text-center text-indigo-700 mb-6">Login to Physio‑Connect</h2>
+        <h2 className="text-3xl font-bold text-center text-indigo-700 mb-6">Login to MediSphere</h2>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <input

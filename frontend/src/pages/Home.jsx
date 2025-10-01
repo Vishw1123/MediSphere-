@@ -7,7 +7,7 @@ export default function Home() {
     <div className="min-h-screen flex flex-col bg-gradient-to-br from-sky-50 via-white to-sky-100">
       {/* Header */}
       <header className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-4 flex justify-between items-center shadow-md">
-        <h1 className="text-2xl font-extrabold tracking-tight">Physio‑Connect</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight">MediSphere</h1>
         <div>
           <button
             onClick={() => navigate('/login')}
@@ -34,7 +34,7 @@ export default function Home() {
       Your Health, Our Mission
     </h2>
     <p className="text-lg text-gray-600 mb-8">
-      Physio‑Connect helps patients book certified physiotherapists for home care, combining convenience with trust. Whether you're recovering or managing chronic pain, our experts are just a click away.
+      MediSphere helps patients book certified physiotherapists for home care, combining convenience with trust. Whether you're recovering or managing chronic pain, our experts are just a click away.
     </p>
     <button
       onClick={() => navigate('/register')}
@@ -50,7 +50,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-gradient-to-r from-purple-700 to-blue-700 text-white text-center py-6 mt-auto">
         <p>📞 88888 11111 | ✉️ abcd@gmail.com</p>
-        <p className="mt-2 text-sm opacity-90">&copy; 2025 Physio‑Connect – All rights reserved</p>
+        <p className="mt-2 text-sm opacity-90">&copy; 2025 MediSphere – All rights reserved</p>
       </footer>
     </div>
   );
